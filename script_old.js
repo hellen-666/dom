@@ -98,7 +98,7 @@ const contagemRegressiva = () =>{
         alert('Tempo Finalizado')
         return
     }
-
+    mostrarCronometro();
     tempoDecorrido -= 1
     console.log('Temporizador: ' + tempoDecorrido)
 }
